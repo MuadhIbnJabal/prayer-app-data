@@ -40,5 +40,11 @@
     "type": "course",
     "category": "brothers",
     "image": "https://raw.githubusercontent.com/MuadhIbnJabal/prayer-app-data/main/notices/seekersoffaith.JPG"
+  },
+  {
+    "id": "tajweed",
+    "type": "course",
+    "category": "brothers",
+    "image": "https://raw.githubusercontent.com/MuadhIbnJabal/prayer-app-data/main/notices/IMG_8071.jpeg"
   }
 ]
